@@ -41,7 +41,7 @@ My long-term project is not a particular application, language, or company.
 
 It is becoming the kind of engineer who can encounter an unfamiliar problem, understand its foundations, and build something that deserves to exist.
 
-This profile is a record of that experiment. The repositories are the evidence — imperfect, evolving, and open to scrutiny.
+This profile is a record of that experiment. The repositories are the evidence. imperfect, evolving, and open to scrutiny.
 
 ---
 
