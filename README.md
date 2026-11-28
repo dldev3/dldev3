@@ -22,7 +22,7 @@ I build software for the world as it is. I study engineering for the world as it
 surface       TypeScript / React / Next.js
 structure     backend logic / APIs / data models
 depth         networks / infrastructure / system design
-elsewhere     philosophy / intellectual history
+elsewhere     philosophy / intellectual history / negotiation
 ```
 
 Some of these are tools I work with. Others are territories I am still learning to navigate. I make no claim to have reached the end of any of them.
