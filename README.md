@@ -19,7 +19,7 @@ I build software for the world as it is. I study engineering for the world as it
 ## The workshop
 
 ```text
-surface       TypeScript / React / Next.js
+surface       TypeScript / React / Next.js / Golang
 structure     backend logic / APIs / data models
 depth         networks / infrastructure / system design
 elsewhere     philosophy / intellectual history / negotiation
